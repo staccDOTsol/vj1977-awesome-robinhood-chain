@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Awesome Robinhood Chain [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of resources for Robinhood Chain — the Arbitrum Orbit Layer 2 for tokenized real-world assets. Chain ID **4663** (mainnet) / **46630** (testnet).
